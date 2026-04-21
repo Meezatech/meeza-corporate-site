@@ -9,10 +9,10 @@ import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
 
 const details = [
-  { icon: MapPin, label: "Office", lines: ["Friedrichstraße 123", "10117 Berlin, Germany"] },
-  { icon: Mail, label: "Email", lines: ["contact@meeza-tech.de"] },
-  { icon: Phone, label: "Phone", lines: ["+49 30 1234 5678"] },
-  { icon: Clock, label: "Hours", lines: ["Mon – Fri: 08:00 – 18:00 CET", "24/7 emergency support"] },
+  { icon: MapPin, label: "Office", lines: ["143 Badminton Road, Downend", "Bristol, England, BS16 6NF"] },
+  { icon: Mail, label: "Email", lines: ["info@meezatechnologies.com"] },
+  { icon: Phone, label: "Phone", lines: ["+44 117 1234 5678"] },
+  { icon: Clock, label: "Hours", lines: ["Mon – Fri: 08:00 – 18:00 GMT", "24/7 emergency support"] },
 ];
 
 export default function Contact() {
@@ -112,7 +112,7 @@ export default function Contact() {
           <div className="rounded-2xl overflow-hidden border border-border shadow-card">
             <iframe
               title="Meeza Technologies office location"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=13.380%2C52.510%2C13.400%2C52.520&layer=mapnik&marker=52.515%2C13.390"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-2.545%2C51.490%2C-2.525%2C51.500&layer=mapnik&marker=51.495%2C-2.535"
               className="w-full h-[420px] grayscale-[0.3]"
               loading="lazy"
             />

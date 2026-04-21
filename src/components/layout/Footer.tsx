@@ -48,9 +48,9 @@ export const Footer = () => {
           <div>
             <h4 className="text-xs uppercase tracking-[0.15em] font-semibold mb-5 text-primary-foreground/60">Get in Touch</h4>
             <ul className="space-y-3 text-sm text-primary-foreground/80">
-              <li className="flex items-start gap-3"><MapPin className="h-4 w-4 mt-0.5 text-accent shrink-0" /><span>Friedrichstraße 123<br />10117 Berlin, Germany</span></li>
-              <li className="flex items-center gap-3"><Mail className="h-4 w-4 text-accent shrink-0" /><span>contact@meeza-tech.de</span></li>
-              <li className="flex items-center gap-3"><Phone className="h-4 w-4 text-accent shrink-0" /><span>+49 30 1234 5678</span></li>
+              <li className="flex items-start gap-3"><MapPin className="h-4 w-4 mt-0.5 text-accent shrink-0" /><span>143 Badminton Road, Downend<br />Bristol, England, BS16 6NF</span></li>
+              <li className="flex items-center gap-3"><Mail className="h-4 w-4 text-accent shrink-0" /><span>info@meezatechnologies.com</span></li>
+              <li className="flex items-center gap-3"><Phone className="h-4 w-4 text-accent shrink-0" /><span>+44 117 1234 5678</span></li>
             </ul>
           </div>
         </div>
