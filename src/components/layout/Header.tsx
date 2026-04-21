@@ -34,7 +34,7 @@ export const Header = () => {
           : "bg-transparent"
       )}
     >
-      <div className="container-tight flex h-18 items-center justify-between py-4">
+      <div className="container-tight flex h-[72px] items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5 group">
           <div className="h-9 w-9 rounded-lg bg-gradient-hero flex items-center justify-center shadow-soft">
             <span className="text-primary-foreground font-bold text-sm tracking-tight">M</span>
